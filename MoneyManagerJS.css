@@ -1,0 +1,294 @@
+body {
+    background-color: #e9edf0;
+    font-family: Arial;
+}
+.top-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 25px;
+    margin-bottom: 15px;
+}
+.main-headinng{
+    margin-top: 20px;
+    margin-left: 30px;
+    font-size: 28px;
+    font-weight: bold;
+} 
+
+.right-controls{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    
+} 
+#resetBtn {
+    background-color: #ff4444;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+#resetBtn:hover {
+    background-color: #cc0000;
+}
+.column-alignment{
+    display: flex;
+    flex-direction: column;
+}
+.container {
+    width: 370px;
+    margin: auto;
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.input {
+    width: 98%;
+    margin-top: 8px;
+    padding: 8px;
+    margin-bottom: 10px;
+}
+.dark-mode-btn{
+    height: 40px;
+    width: 100px;
+    background-color: black;
+    color: white;
+   border-radius: 4px;
+} 
+.light-mode-btn{
+    height: 40px;
+    width: 100px;
+    background-color:white;
+    color: black;
+   border-radius: 4px;
+}
+.btn {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    background-color: #0077ff;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #005ec7;
+}
+
+.item-box-red {
+    background-color:#ffd1d1;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 6px;
+} 
+.item-box-green{
+    background-color:#d1f7d1;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 6px;
+}
+
+.del-btn {
+    background-color: red;
+    color: white;
+    border: none;
+    padding: 5px 8px;
+    float: right;
+    cursor: pointer;
+}
+.rowContainer {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between; 
+    align-items: center; 
+     gap: 10px;
+}
+.del-btn:hover {
+    background-color: darkred;
+}
+.edit-btn{
+    background-color:orange;
+    color: white;
+    border: none;
+    padding: 5px 8px;
+    cursor: pointer; 
+} 
+.edit-btn:hover{
+    background-color: darkorange;
+} 
+
+.switch{
+    display: block;
+    text-align: right;
+    cursor: pointer;
+    margin-bottom: 10px;
+    font-weight: bold;
+    color: #333; 
+} 
+.main-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    width: 100%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 10px;
+}
+.left-box {
+    background-color: black;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+} 
+.right-box {
+    background-color: black;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.amount-black{
+    color: black;
+    margin-left: 10px;
+} 
+.amount-green{
+    color:lightgreen;
+    margin-left: 10px;
+}
+.search-box{
+    margin-top: 30px;
+    margin-left: 10px;
+     background: #ffffff; 
+     box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+     height: 100px;
+     width: 90%;
+     border-radius: 10px;
+     padding-top: 30px;
+     padding-left: 20px;
+}
+.alignment{
+    margin-top: 10px;
+    margin-left: 10pxs;
+}
+.error {
+    color: red;
+    font-size: 14px;
+    margin-top: -5px;
+    margin-bottom: 10px;
+}
+
+.export-btn{
+    background-color: red;
+    color: white;
+    height: 40px;
+    width: 120px;
+    border-radius: 5px;
+}
+.summary-box {
+    background: #ffffff;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    margin-bottom: 20px;
+    height: 120px; 
+}
+.expense-list-box {
+    background: #ffffff;
+    padding: 15px;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+
+    height: 300px;            
+    overflow-y: auto;         
+}
+.search_input{
+    margin-top: 10px;
+    height: 30px;
+    width: 80%;
+}
+.row-alignment{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+}
+
+/* DARK MODE CSS */
+
+body.dark-mode {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+body.dark-mode .summary-box{
+    background-color: black;
+}
+body.dark-mode .expense-list-box{
+    background-color:black;
+}
+body.dark-mode .right-box{
+   background-color: white;
+}
+body.dark-mode .search-box{
+    background-color: black;
+}
+body.dark-mode .left-box{
+    background-color: white;
+}
+body.dark-mode .container {
+    background-color: #1e1e1e;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+}
+body.dark-mode .item-box-red{
+    color: black;
+} 
+body.dark-mode .item-box-green{
+    color:black;
+}
+body.dark-mode .item-box {
+    background-color: #2a2a2a;
+    color: #e0e0e0;
+}
+
+body.dark-mode .input,
+body.dark-mode #searchInput {
+    background-color: #2a2a2a;
+    color: #e0e0e0;
+    border: 1px solid #555;
+}
+body.dark-mode .amount-black{
+    color: white;
+}
+body.dark-mode .btn {
+    background-color: #0077ff;
+}
+
+body.dark-mode .btn:hover {
+    background-color: #005ec7;
+}
+
+body.dark-mode .del-btn {
+    background-color: #e74c3c;
+}
+
+body.dark-mode .edit-btn {
+    background-color: #f39c12;
+}
+
+body.dark-mode .category-badge {
+    color: white;
+} 
+  
+.amount-red{
+    color: red;
+}
+
+/* Convert to mobile view*/
+@media (max-width: 768px) {
+    .main-grid {
+        grid-template-columns: 1fr;
+    }
+} 

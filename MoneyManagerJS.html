@@ -1,0 +1,103 @@
+<!DOCTYPE html> 
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,initial-scale=1" />
+        <title>Money Manager - JS</title>
+        <link rel="stylesheet" href="MoneyManagerJS.css">
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+        <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+    </head>
+
+    <body> 
+      <div class="top-header">
+         <!--Main heading-->
+         <h1 class="main-headinng">Money Manager</h1> 
+         <!--Download the pdf-->
+         <button id="exportPdfBtn" class="export-btn">Download PDF</button>
+        
+         <div class="right-controls"> 
+           <!--Dark & light Mode convertion button-->
+             <button id="darkModeSwitch" class="dark-mode-btn">Dark Mode</button>
+             <!--resetButton-->
+             <button id="resetBtn">Reset</button>
+          </div>
+      </div>
+     
+       <div class="main-grid">  
+        
+          <div class="left-box">
+            <div class="container">
+            <h2>Expense Tracker</h2>
+           <form id="formValue">  
+                <label>Expense Name</label> 
+                <input type="text" id="expenseName" class="input"/> 
+                <p id="nameError" class="error"></p>
+
+                <label class="label">Amount</label>
+                <input type="number" id="expenseAmount" class="input"/>  
+                <p id="amountError" class="error"></p>
+
+                <label class="label">Date</label>
+                <input type="date" id="expenseDate" class="input" />
+                <p id="dateError" class="error"></p>
+
+                <label class="label">Category</label>
+                <select id="expenseCategory" class="input">
+                   <option value="">Select Type</option>
+                   <option value="Expense">Expense</option>
+                   <option value="Income">Income</option>
+                </select>
+                <p id="categoryError" class="error"></p>
+                <button id="AddExpenseButton" class="btn">Add Expenses</button> 
+              
+           </form>
+           
+           
+             
+         </div> 
+           <div class="search-box">
+               
+                <label >Search Expenses</label>
+               <input type="search" id="searchInput" class="search_input" placeholder="Type name or category...">
+               
+               
+           </div>
+        
+        </div>
+        <div class="right-box">
+          <div id="exportSection">
+              <div class="summary-box">
+              <h1>Summary</h1>
+            <div class="row-alignment">
+               <h4 id="totalExpense" class="amount-red">Expenses: ₹ 0</h4>
+               <h4 id="totalBalance" class="amount-black">Balance: ₹ 0</h4>
+               <h4 id="totalIncome" class="amount-green">Income: ₹ 0</h4>
+            </div>
+          </div>
+          <select id="sortSelect" class="input">
+           <option value="">Sort By</option>
+            <option value="date-new">Date: Newest First</option>
+            <option value="date-old">Date: Oldest First</option>
+            <option value="amount-high">Amount: High to Low</option>
+            <option value="amount-low">Amount: Low to High</option>
+          </select>
+
+           <div class="expense-list-box">
+
+            <h3>Expense List</h3> 
+             
+
+            <div id="expenseContainer"></div> 
+          </div>
+          </div>
+             
+      </div> 
+        </div>
+      
+
+          
+       <script src="MoneyManagerJS.js"></script>
+    </body>
+</html>
